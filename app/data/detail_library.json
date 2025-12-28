@@ -1,0 +1,20 @@
+[
+  {
+    "host_element": "External Wall",
+    "adjacent_element": "Slab",
+    "exposure": "External",
+    "detail_name": "External Wall–Slab Junction Waterproofing"
+  },
+  {
+    "host_element": "Internal Wall",
+    "adjacent_element": "Slab",
+    "exposure": "Internal",
+    "detail_name": "Internal Wall–Slab Junction Detail"
+  },
+  {
+    "host_element": "External Wall",
+    "adjacent_element": "Foundation",
+    "exposure": "External",
+    "detail_name": "External Wall–Foundation Junction Detail"
+  }
+]
